@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>List an Item — Rent Kart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header small">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Rent Kart</a>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="list-item.html" class="nav-link active">List Item</a></li>
+                </ul>
+                <button id="mobile-menu-button" aria-expanded="false" aria-label="Open menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h1>List an item to rent</h1>
+            <form id="listForm" class="listing-form" enctype="multipart/form-data" novalidate>
+                <label for="title">Item title</label>
+                <input id="title" type="text" required>
+
+                <label for="description">Short description</label>
+                <textarea id="description" rows="4" required></textarea>
+
+                <label for="price">Price (per day in ₹)</label>
+                <input id="price" type="number" min="0" required>
+
+                <label for="image">Upload image</label>
+                <input id="image" type="file" accept="image/*">
+
+                <div id="previewWrap" class="image-preview" style="display:none">
+                    <p>Preview:</p>
+                    <img id="previewImage" alt="preview" src="">
+                </div>
+
+                <button class="btn btn-primary" type="submit">Publish item</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-row">
+                <div>© 2025 Rent Kart</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

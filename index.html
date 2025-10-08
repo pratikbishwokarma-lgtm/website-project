@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rent Kart — Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Rent Kart</a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li class="nav-item has-dropdown">
+                        <a href="about.html" class="nav-link">About</a>
+                        <button class="drop-toggle" aria-expanded="false" aria-label="Open about submenu">▾</button>
+                        <ul class="dropdown">
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="about-team.html">Team</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="signup.html" class="nav-link">Sign Up</a>
+                        <button class="drop-toggle" aria-expanded="false" aria-label="Open sign up submenu">▾</button>
+                        <ul class="dropdown">
+                            <li><a href="signup.html">Create Account</a></li>
+                            <li><a href="list-item.html">List an item</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <button id="mobile-menu-button" aria-expanded="false" aria-label="Open menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-left">
+                <h1 class="hero-title">Why buy? <br><span class="accent">Just Rent!</span></h1>
+                <p class="hero-sub">Rent Kart helps you borrow and lend locally — save money, reduce waste, and join
+                    your community.</p>
+
+                <div class="hero-actions">
+                    <a href="signup.html" class="btn btn-primary">Create account</a>
+                    <button id="loginBtn" class="btn btn-ghost">Log in</button>
+                </div>
+
+                <div class="search-box">
+                    <input id="searchInput" type="search" placeholder="Search items: camera, bike, tent..."
+                        autocomplete="off">
+                    <ul id="searchSuggestions" class="search-suggestions" aria-hidden="true"></ul>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <!-- Replace this with your exported megaphone illustration -->
+                <img src="images/megaphone.png" alt="Illustration" class="illustration"
+                    onerror="this.src='https://via.placeholder.com/560x380/ffffff/8af44a?text=Illustration'">
+            </div>
+        </section>
+
+        <section class="featured container" id="featured-items">
+            <h2>Top Rated Local Listings</h2>
+            <div class="cards-grid">
+                <!-- card example, each View button opens modal -->
+                <article class="card">
+                    <img src="hi.avif" alt="Canon R6" />
+                    <div class="card-body">
+                        <h3>Canon EOS R6</h3>
+                        <p class="muted">New Delhi • 2 km</p>
+                        <div class="card-row">
+                            <span class="price">₹1,100/day</span>
+                            <button class="btn btn-sm btn-outline view-details" data-title="Canon EOS R6"
+                                data-desc="Full-frame mirrorless camera. Body + 24-105mm kit."
+                                data-price="₹1,100/day">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="splendor-plus-xtec665968736dd79.avif" alt="Hero Splendor" />
+                    <div class="card-body">
+                        <h3>Hero Splendor — Commuter Bike</h3>
+                        <p class="muted">Gurgaon • 4 km</p>
+                        <div class="card-row">
+                            <span class="price">₹300/day</span>
+                            <button class="btn btn-sm btn-outline view-details" data-title="Hero Splendor"
+                                data-desc="Reliable commuter bike — pickup nearby." data-price="₹300/day">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="yamaha-fx280-semi-acoustic-guitar-500x500.webp" alt="Yamaha F310" />
+                    <div class="card-body">
+                        <h3>Yamaha F310 Acoustic Guitar</h3>
+                        <p class="muted">Noida • 7 km</p>
+                        <div class="card-row">
+                            <span class="price">₹250/day</span>
+                            <button class="btn btn-sm btn-outline view-details" data-title="Yamaha F310"
+                                data-desc="Acoustic guitar — great tone for jamming." data-price="₹250/day">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="center">
+                <a href="list-item.html" class="btn btn-secondary">List your item</a>
+            </div>
+        </section>
+
+        <section class="why container">
+            <h2>Why Rent with Rent Kart?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <strong>Save Money</strong>
+                    <p>Rent what you need without buying expensive gear.</p>
+                </div>
+                <div class="feature">
+                    <strong>Local Community</strong>
+                    <p>Borrow from neighbors and support people nearby.</p>
+                </div>
+                <div class="feature">
+                    <strong>Sustainable</strong>
+                    <p>Reduce waste by reusing items rather than purchasing new ones.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-row">
+                <div>© 2025 Rent Kart</div>
+                <nav class="footer-nav">
+                    <a href="about.html">About</a>
+                    <a href="signup.html">Sign Up</a>
+                    <a href="list-item.html">List Item</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for item details -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button id="modalClose" class="modal-close" aria-label="Close modal">✕</button>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+            <p id="modalPrice" class="price"></p>
+            <div class="modal-actions">
+                <a href="signup.html" class="btn btn-primary">Sign up to Rent</a>
+                <a href="#" class="btn btn-outline" id="modalContact">Contact Owner</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
